@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="/images/icon.png">
+    <link rel="stylesheet" href="style.css">
+    <title>MOOVIES - filmgyűjtemény</title>
+</head>
+<body>
+    <div>
+        <div class="logo">MOOVIES</div>
+        <div class="menu">
+            <ul>
+                <li class="dropdown"><a href="javascript:void(0)" class="dropbtn">Bejelentkezés</a>
+                <div class="dropdown-content">
+                    <form>
+                    <label for="username">Felhasználónév</label>
+                    <input type="text" id="username" name="username">
+                    <label for="password">Jelszó</label>
+                    <input type="password" id="password" name="password">
+                    <button type="submit" id="loginBtn">Bejelentkezés</button>
+                    </form>
+                </div></li>
+                <li><a href="#">Főoldal</a></li>
+                <li><a href="kategoriak.html">Kategóriák</a></li>
+                <li><a href="lista.html">Filmlista</a></li>
+                <li><a href="interaktiv.html">Kedvencek</a></li>
+                <li><a href="urlap.html">Kapcsolat</a></li>
+                <li><a href="rolunk.html">Rólunk</a></li>
+            </ul>
+        </div>
+        <div class="section-index">
+            <div class="section_label">Most a mozikban</div>
+            
+            <div>
+                <label for="cinemaSelect"><b>Válassz mozit:</b></label>
+                <select id="cinemaSelect">
+                    <option value="Összes">Összes mozi</option>
+                    <option value="Cinema City Allee">Cinema City Allee</option>
+                    <option value="Cinema City Aréna">Cinema City Aréna</option>
+                    <option value="Cinema City Duna Plaza">Cinema City Duna Plaza</option>
+                    <option value="Cinema City Campona">Cinema City Campona</option>
+                    <option value="Cinema City Westend">Cinema City Westend</option>
+                </select>
+                <span id="cinemaCount" style="margin-left: 15px; font-weight: bold;"></span><br>
+                <div>Rendezés fejlécre kattintással.</div>
+            </div>
+
+            <table id="screeningTable" border="1" cellpadding="5">
+                <thead>
+                    <tr>
+                        <th  style="width: 200px;">Mozi</th>
+                        <th>Film</th>
+                        <th>Időpont</th>
+                        <th>Kategória</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+
+        <div class="footer">
+            <div>
+                <ul>
+                    <li><b>Navigáció</b></li>
+                <li><a href="index.html">Főoldal</a></li>
+                <li><a href="kategoriak.html">Kategóriák</a></li>
+                <li><a href="lista.html">Filmlista</a></li>
+                <li><a href="urlap.html">Kedvencek</a></li>
+                <li><a href="rolunk.html">Rólunk</a></li>
+                </ul>
+            </div>
+            <div>
+                <ul>
+                    <li><a href="urlap.html">Kapcsolat</a></li>
+                    <li><a href="#">Adatvédelmi nyilatkozat</a></li>
+                    <li><a href="#">Impresszum</a></li>
+                    <li><a href="#">Általános szerződési feltételek</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="u1vva2">Webprogramozás I. - Beadandó - Búzási-Sziráki Orsolya - Neptun: U1VVA2 - EKKE PTI 2025</div>
+
+    <script src="app.js"></script>
+</body>
+</html>

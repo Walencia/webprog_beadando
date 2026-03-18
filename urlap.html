@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="/images/icon.png">
+    <link rel="stylesheet" href="style.css">
+    <title>MOOVIES - filmgyűjtemény</title>
+</head>
+<body>
+    <div>
+        <div class="logo">MOOVIES</div>
+        <div class="menu">
+            <ul>
+                <li class="dropdown"><a href="javascript:void(0)" class="dropbtn">Bejelentkezés</a>
+                <div class="dropdown-content">
+                    <form>
+                    <label for="username">Felhasználónév</label>
+                    <input type="text" id="username" name="username">
+                    <label for="password">Jelszó</label>
+                    <input type="password" id="password" name="password">
+                    <button type="submit" id="loginBtn">Bejelentkezés</button>
+                    </form>
+                </div></li>
+                <li><a href="index.html">Főoldal</a></li>
+                <li><a href="kategoriak.html">Kategóriák</a></li>
+                <li><a href="lista.html">Filmlista</a></li>
+                <li><a href="interaktiv.html">Kedvencek</a></li>
+                <li><a href="#">Kapcsolat</a></li>
+                <li><a href="rolunk.html">Rólunk</a></li>
+            </ul>
+        </div>
+            <div class="section">
+                <div class="section_label">Kapcsolat</div>
+                <h1>Üzenetküldő űrlap</h1>
+                <p>Kérjük, töltse ki az alábbi űrlapot, ha kérdése vagy észrevétele van számunkra.<br>
+                    Munkatársaink hamarosan felveszik Önnel a kapcsolatot.</p>
+                <form id="messageform" onsubmit="return false;">
+                    <input type="text" id="nev" placeholder="Név" required>
+                    <input type="email" id="email" placeholder="e-mail" required><br><br>
+                    <textarea id="uzenet" rows="10" cols="60" required></textarea><br><br>
+                    <input type="submit" value="Küldés">
+                </form>
+                <div class="msg" id="msg" ></div>
+            </div>
+        <div class="footer">
+            <div>
+                <ul>
+                <li><b>Navigáció</b></li>
+                <li><a href="index.html">Főoldal</a></li>
+                <li><a href="kategoriak.html">Kategóriák</a></li>
+                <li><a href="lista.html">Filmlista</a></li>
+                <li><a href="urlap.html">Kedvencek</a></li>
+                <li><a href="rolunk.html">Rólunk</a></li>
+                </ul>
+            </div>
+            <div>
+                <ul>
+                <li><a href="urlap.html">Kapcsolat</a></li>
+                <li><a href="#">Adatvédelmi nyilatkozat</a></li>
+                <li><a href="#">Impresszum</a></li>
+                <li><a href="#">Általános szerződési feltételek</a></li>
+                </ul>
+            </div>
+            <div>
+            </div>
+        </div>
+    </div>
+<div class="u1vva2">Webprogramozás I. - Beadandó - Búzási-Sziráki Orsolya - Neptun: U1VVA2 - EKKE PTI 2025</div>
+
+<script src="app.js"></script>
+</body>
+</html>

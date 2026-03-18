@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="/images/icon.png">
+    <link rel="stylesheet" href="style.css">
+    <title>MOOVIES - filmgyűjtemény</title>
+</head>
+<body>
+    <div>
+        <div class="logo">MOOVIES</div>
+        <div class="menu">
+            <ul>
+                <li class="dropdown"><a href="javascript:void(0)" class="dropbtn">Bejelentkezés</a>
+                <div class="dropdown-content">
+                    <form>
+                    <label for="username">Felhasználónév</label>
+                    <input type="text" id="username" name="username">
+                    <label for="password">Jelszó</label>
+                    <input type="password" id="password" name="password">
+                    <button type="submit" id="loginBtn">Bejelentkezés</button>
+                    </form>
+                </div></li>
+                <li><a href="index.html">Főoldal</a></li>
+                <li><a href="kategoriak.html">Kategóriák</a></li>
+                <li><a href="lista.html">Filmlista</a></li>
+                <li><a href="#">Kedvencek</a></li>
+                <li><a href="urlap.html">Kapcsolat</a></li>
+                <li><a href="rolunk.html">Rólunk</a></li>
+            </ul>
+        </div>
+            <div class="section-categories">
+                <div class="section_label">Kedvencek</div>
+                <div id="statisztika"></div>
+                <h1>Filmlista</h1>
+                <input type="text" id="kereso" placeholder="Keresés cím alapján...">
+                <select id="kategoriavalaszto">
+                  <option value="">Összes kategória</option>
+                  <option value="Akció">Akció</option>
+                  <option value="Horror">Horror</option>
+                  <option value="Vígjáték">Vígjáték</option>
+                  <option value="Családi">Családi</option>
+                </select>
+                <div>Kedvencekhez adás sorra kattintással.</div>
+                <div id="talalatok"></div>
+                  <table id="filmTabla">
+                    <thead>
+                      <tr>
+                        <th>Cím</th>
+                        <th>Kategória</th>
+                        <th>Év</th>
+                      </tr>
+                    </thead>
+                    <tbody></tbody>
+                  </table>
+
+                  <h2>Kedvencek</h2>
+                  <div id="osszefoglalas">🎬 Összes kedvenc: <span id="osszeskedvenc">0</span> db</div>
+                  <div>Törlés a kedvencek közül sorra kattintással.</div>
+                  <table id="kedvencekTabla">
+                    <thead>
+                      <tr>
+                        <th>Cím</th>
+                        <th>Kategória</th>
+                        <th>Év</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                    </tbody>
+                  </table>  
+            </div>
+        <div class="footer">
+            <div>
+                <ul>
+                <li><b>Navigáció</b></li>
+                <li><a href="index.html">Főoldal</a></li>
+                <li><a href="kategoriak.html">Kategóriák</a></li>
+                <li><a href="lista.html">Filmlista</a></li>
+                <li><a href="urlap.html">Kedvencek</a></li>
+                <li><a href="rolunk.html">Rólunk</a></li>
+                </ul>
+            </div>
+            <div>
+                <ul>
+                <li><a href="urlap.html">Kapcsolat</a></li>
+                <li><a href="#">Adatvédelmi nyilatkozat</a></li>
+                <li><a href="#">Impresszum</a></li>
+                <li><a href="#">Általános szerződési feltételek</a></li>
+                </ul>
+            </div>
+            <div>
+            </div>
+        </div>
+    </div>
+    <div class="u1vva2">Webprogramozás I. - Beadandó - Búzási-Sziráki Orsolya - Neptun: U1VVA2 - EKKE PTI 2025</div>
+<script src="app.js"></script>
+</body>
+</html>

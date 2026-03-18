@@ -1,0 +1,331 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Limelight&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Quicksand", sans-serif;
+  font-size: 13px;
+  background-color: #111111;
+  color: white;
+  }
+
+@media (max-width: 768px) {
+    body {
+    font-size: 14px;
+    }
+    .menu ul {
+    flex-direction: column;
+    align-items: center;
+    }
+    .login {
+    position: static; 
+    width: 100%;
+    margin: 10px 0;
+    }
+  
+    .logo {
+    position: static;
+    text-align: center;
+    margin: 10px 0;
+    }
+    .section {
+    flex-direction: column;
+    padding: 50px 20px;    
+    gap: 10px;             
+    }
+    }   
+
+  body a{
+    color: grey;
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+
+  body a:hover{
+    color: lightgrey;
+  }
+  
+div.logo {
+  font-size: 25px;
+  font-family: Limelight, cursive;
+  position:absolute;
+  left: 10px;
+  top: 10px; 
+  letter-spacing: 2px;
+}
+
+div.menu ul {
+  display: flex;
+  justify-content: flex-end;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #333333;
+  text-transform: uppercase
+}
+
+div.menu a {
+  display: inline-block;
+  color: white;
+  padding: 14px 20px;
+  text-decoration: none;
+}
+
+.dropdown {
+  position: relative;
+}
+
+div.menu a, .dropbtn {
+  display: inline-block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+
+.dropdown-content {
+  display: none;
+  background-color: #111111;
+  position: absolute;
+  width: 200px;
+  padding: 10px;
+  font-size: 12px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+input[type="text"], input[type="password"], input[type="email"], input[type="submit"] {
+  background-color: #222222;
+  color: white;
+}
+
+input[type="text"]::placeholder, input[type="password"]::placeholder, input[type="email"]::placeholder {
+  color: grey;
+}
+
+select {
+  background-color: #222222;
+  color: grey;
+}
+
+textarea {
+  background-color: #222222;
+  color: white;
+}
+
+.dropdown-content input {
+  border: none;
+  border-radius: 0%;
+  margin: 5px 0px;
+  width: 100%;
+  height: 20px;
+  padding: 1px;
+}
+
+.dropdown-content button {
+  background-color: #444444;
+  color: white;
+  border: none;
+  margin: 5px 0px;
+  width: 100%;
+  padding: 10px 3px;
+  cursor:pointer;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+div.menu a:hover, .dropdown:hover .dropbtn{
+    background-color: #111111;
+}
+
+.footer { grid-area: footer;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  line-height: 1.5;
+}
+
+.footer ul{
+  list-style-type: none;
+  text-transform: uppercase;
+}
+
+.footer div{
+  margin: 5px;
+  width: auto;
+}
+
+.responsive {
+  width: 100%;
+  height: auto;
+}
+
+.u1vva2 {
+  text-align: center;
+  font-size: 12px;
+  color: grey;
+  margin: 20px 0;
+}
+
+/* Index */
+
+
+.section-index {
+  background-color: #333333;
+  justify-content: center;
+  gap: 20px;
+  padding: 100px;
+  position: relative;
+}
+
+.section-index div {
+  padding: 10px;
+}
+
+.section_label {
+  position: absolute;
+  text-transform: uppercase;
+  top: 50px;
+  left: 50px;
+  font-family: 'Arial Narrow Bold', sans-serif;
+  font-size: 25px;
+}
+
+/* Kategóriák */
+
+.section-categories {
+  background-color: #333333;
+  justify-content: center;
+  gap: 20px;
+  padding: 100px;
+  position: relative;
+  overflow: auto;
+}
+
+.section-categories div {
+  padding: 5px;
+}
+
+.category-list ul {
+  display: flex;
+  justify-content: center;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.category-list a {
+  display: inline-block;
+  color: white;
+  padding: 14px 20px;
+  text-decoration: none;
+}
+
+.category-list,
+.results-count {
+  vertical-align: middle;
+}
+
+.category-list a.active {
+  background-color: #0000004f;
+  border-radius: 8px;
+}
+
+.results-count {
+  margin-left: 20px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.movies {
+  width: auto;
+}
+
+.movie {
+  float: left;
+  border: 1px solid black;
+  padding: 5px;
+  margin: 5px;
+  width: 200px;
+}
+
+.movie img {
+  width: auto;
+  height: 290px;
+}
+
+/* Lista */
+
+    h1 {
+      margin-bottom: 10px;
+    }
+    .filters {
+      margin: 20px 0;
+    }
+    input, select {
+      padding: 6px 10px;
+      border-radius: 6px;
+      border: none;
+      margin: 0 5px;
+    }
+    table {
+      width: 90%;
+      margin: 0 auto;
+      border-collapse: collapse;
+      background-color: #222;
+    }
+    th, td {
+      border-bottom: 1px solid #444;
+      padding: 10px;
+    }
+    th {
+      background-color: #333;
+    }
+    tr:hover {
+      background-color: #2a2a2a;
+    }
+    #statisztika {
+      margin-bottom: 15px;
+      font-size: 16px;
+      color: #ccc;
+    }
+
+/* Kapcsolat */
+.msg {
+  color: lightgreen;
+  margin-bottom: 10px;
+}
+
+textarea {
+  min-width: 400px;
+  padding: 10px;
+  margin: 5px;
+  border-radius: 6px;
+  border: none;
+  resize: both;
+  font-family: "Quicksand", sans-serif;
+}
+
+.section {
+  background-color: #333333;
+  justify-content: center;
+  gap: 20px;
+  padding: 100px;
+  position: relative;
+}
+
+/* Rólunk */
+
+.section-about {
+  background-color: #333333;
+  justify-content: center;
+  gap: 20px;
+  padding: 100px;
+  position: relative;
+  font-size: 15px;
+}

@@ -1,7 +1,7 @@
 # Moovies – Webprogramozás I. beadandó
 
 ## Live demo
-(https://walencia.github.io/webprog_beadando/)
+https://walencia.github.io/webprog_beadando/
 
 ## Projekt leírás
 A *Moovies* egy többoldalas webalkalmazás, amely filmek kezelésére és megjelenítésére készült.  
